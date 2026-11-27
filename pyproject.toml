@@ -30,6 +30,7 @@ dependencies = [
     "tqdm>=4.70.1",
     "unstructured>=0.27.37",
     "uvicorn>=0.54.0",
+    "zhipuai>=2.1.5.20250825",
 ]
 
 [dependency-groups]
